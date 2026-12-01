@@ -1,0 +1,23 @@
+* {
+    color: gray;
+    margin: 0px;
+    padding: 0px;
+    background-color: darkblue;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.fout {
+    color: white;
+    margin-left: .5rem;
+}
+
+.uitvoer {
+    margin-top: 1.5rem;
+    font-weight: bold;
+}
